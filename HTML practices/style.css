@@ -1,0 +1,53 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    font-style: italic;
+    background-color: #e9ecef;
+    font-size:large;
+    margin: 0;
+    padding: 0;
+}
+table{
+    margin-top: 10px;
+}
+.card{
+    border-radius: 10px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 25px;
+    max-width: 600px;
+}
+.btn-linkedin{
+    margin-top: 15px;
+    padding: 8px 20px;
+}
+table{
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+}
+.profile-card{
+    max-width: 600px;
+    border-radius: 10px;
+}
+.profile-card img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+.profile-card h2{
+    font-weight: 600;
+}
+.profile-card h4{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.profile-card p{
+    color: #6c757d;
+    font-size: 14px;
+}
+.list-group{
+    margin-bottom: 15px;
+}
